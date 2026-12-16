@@ -1,3 +1,5 @@
+> **Moved.** This artifact is now maintained in [`Matthew-Eucaristo/math-problems`](https://github.com/Matthew-Eucaristo/math-problems/tree/main/problems/chung-conj-odd-counterexample). This repository is retained as a read-only historical snapshot; corrections, verification updates, issues, and pull requests should use the consolidated repository.
+
 # A counterexample to Conjecture 5.2 of arXiv:2612.11603
 
 **Claim.** The integer
